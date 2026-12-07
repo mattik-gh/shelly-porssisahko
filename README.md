@@ -1,6 +1,11 @@
 # shelly-porssisahko - Pörssisähköohjaus Shelly-releisiin
 [![License](https://img.shields.io/badge/License-AGPLv3-orange)](https://choosealicense.com/licenses/agpl-3.0/)
 
+> [!IMPORTANT]
+> **Tämä versio on korvattu: [PriceShift](https://github.com/mattik-gh/priceshift-for-shelly)** on tämän version jatkokehitys (versio 11.0.0). Asetukset siirtyvät päivityksessä automaattisesti. Tätä repoa ei enää päivitetä.
+>
+> **This version has been replaced: [PriceShift](https://github.com/mattik-gh/priceshift-for-shelly)** is the further development of this version (version 11.0.0). The settings move automatically in the update. This repository is no longer updated.
+
 > **Tämä on muokattu versio (10.0.0), joka perustuu alkuperäiseen versioon 3.4.0.**
 >
 > Muokkaukset: Versio 10.0.0, [@mattik-gh](https://github.com/mattik-gh)<br>
